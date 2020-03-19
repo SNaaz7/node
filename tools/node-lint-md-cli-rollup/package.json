@@ -18,7 +18,7 @@
   },
   "main": "dist/index.js",
   "scripts": {
-    "build": "npx rollup -c",
-    "build-node": "npm run build && npx shx cp dist/index.js ../lint-md.js"
+    "build": "node init && npx rollup -c",
+    "build-node": "node init && npm run build && npx shx cp dist/index.js ../lint-md.js"
   }
 }

@@ -37,9 +37,9 @@
   },
   "scripts": {
     "develop": "gatsby develop",
-    "start": "npm run develop",
-    "build": "gatsby build",
-    "build:static": "GATSBY_IS_STATIC=true gatsby build --prefix-paths",
+    "start": "node init && npm run develop",
+    "build": "node init && gatsby build",
+    "build:static": "node init && GATSBY_IS_STATIC=true gatsby build --prefix-paths",
     "serve": "gatsby serve"
   }
 }
